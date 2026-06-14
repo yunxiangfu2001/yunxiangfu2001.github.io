@@ -89,8 +89,12 @@
 
 .project-title {
   color: var(--global-text-color);
-  font-weight: 700;
+  font-weight: 400;
   line-height: 1.25;
+}
+
+.project-title strong {
+  font-weight: 700;
 }
 
 .project-meta {
