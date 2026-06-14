@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: 
+hide_title: true
 author_profile: true
 redirect_from: 
   - /about/
@@ -16,7 +17,7 @@ My research focuses on building efficient foundation models for vision understan
 Before starting my Ph.D., I received my Bachelor of Arts and Sciences degree from The University of Hong Kong in 2023, majoring in Applied Artificial Intelligence.
 
 
-## Selected Publications
+## Research Experience
 
 <section class="research-area">
   <h3>Efficient Vision Foundation Models</h3>
