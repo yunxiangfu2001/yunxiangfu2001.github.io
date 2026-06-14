@@ -11,26 +11,69 @@ author_profile: true
 
 {% include base_path %}
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+<h2>Efficient Vision Foundation Models</h2>
+
+<div class="pub-list">
+  <div class="pub-item">
+    <div class="pub-title">SegMAN: Omni-scale Context Modeling with State Space Models and Local Attention for Semantic Segmentation</div>
+    <div class="pub-authors">Yunxiang Fu, Meng Lou, Yizhou Yu</div>
+    <div class="pub-venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2025, CCF-A</div>
+    <div class="pub-links">[<a href="https://arxiv.org/abs/2412.11890">Paper</a>] [<a href="https://github.com/yunxiangfu2001/SegMAN">Code</a>]</div>
+  </div>
+
+  <div class="pub-item">
+    <div class="pub-title">LaMamba-Diff: Linear-Time High-Fidelity Diffusion Models Based on Local Attention and Mamba</div>
+    <div class="pub-authors">Yunxiang Fu, Chaoqi Chen, Yizhou Yu</div>
+    <div class="pub-venue">British Machine Vision Conference (BMVC), 2025, CORE A</div>
+    <div class="pub-links">[<a href="https://arxiv.org/abs/2408.02615">Paper</a>] [<a href="https://github.com/yunxiangfu2001/LaMamba-Diff">Code</a>]</div>
+  </div>
+
+  <div class="pub-item">
+    <div class="pub-title">SparX: A Sparse Cross-Layer Connection Mechanism for Hierarchical Vision Mamba and Transformer Networks</div>
+    <div class="pub-authors">Meng Lou, Yunxiang Fu, Yizhou Yu</div>
+    <div class="pub-venue">AAAI Conference on Artificial Intelligence (AAAI), 2025, CCF-A</div>
+    <div class="pub-links">[<a href="https://arxiv.org/abs/2409.09649">Paper</a>] [<a href="https://github.com/LMMMEng/SparX">Code</a>]</div>
+  </div>
+</div>
+
+<h2>Continual Learning for Vision Foundation Models</h2>
+
+<div class="pub-list">
+  <div class="pub-item">
+    <div class="pub-title">One Adapter, Many Tasks: Task-Conditioned Feature Transformations for Continual Learning</div>
+    <div class="pub-authors">Yunxiang Fu, Meng Lou, Yizhou Yu</div>
+    <div class="pub-venue">NeurIPS 2026 submission</div>
+  </div>
+
+  <div class="pub-item">
+    <div class="pub-title">Scaling Continual Learning to 300+ Tasks with Bi-Level Routing Mixture-of-Experts</div>
+    <div class="pub-authors">Meng Lou, Yunxiang Fu, Yizhou Yu</div>
+    <div class="pub-venue">International Conference on Machine Learning (ICML), 2026, CCF-A</div>
+    <div class="pub-links">[<a href="https://arxiv.org/abs/2602.03473">Paper</a>] [<a href="https://github.com/LMMMEng/CaRE">Code</a>]</div>
+  </div>
+</div>
+
+<h2>Diffusion Models and Data Augmentation</h2>
+
+<div class="pub-list">
+  <div class="pub-item">
+    <div class="pub-title">DreamDA: Generative Data Augmentation with Diffusion Models</div>
+    <div class="pub-authors">Yunxiang Fu, Chaoqi Chen, Yu Qiao, Yizhou Yu</div>
+    <div class="pub-venue">Journal submission</div>
+    <div class="pub-links">[<a href="https://arxiv.org/abs/2403.12803">Paper</a>] [<a href="https://github.com/yunxiangfu2001/DreamDA">Code</a>]</div>
+  </div>
+</div>
+
+<h2>Cross-Domain Foundation Model Representation Learning</h2>
+
+<div class="pub-list">
+  <div class="pub-item">
+    <div class="pub-title">Protein Representation Learning via Knowledge Enhanced Reasoning</div>
+    <div class="pub-authors">Hong-Yu Zhou, Yunxiang Fu, Zhicheng Zhang, Cheng Bian, Yizhou Yu</div>
+    <div class="pub-venue">International Conference on Learning Representations (ICLR), 2023, CCF-A</div>
+    <div class="pub-links">[<a href="https://arxiv.org/abs/2301.13154">Paper</a>] [<a href="https://github.com/HICAI-ZJU/KeAP">Code</a>]</div>
+  </div>
+</div>
 
 
 
