@@ -57,6 +57,7 @@ For the full and most up-to-date publication list, please see my [Google Scholar
 
 ## News
 
+* **2026.11:** PIN: Plug-in Memory for Class-Incremental Learning over Long Task Sequences is accepted to AAAI 2027.
 * **2026.10:** A2Mamba is accepted to TPAMI 2026.
 * **2026.10:** Our study on the accuracy-safety trade-off of large reasoning models in clinical diagnostics is published in Nature Communications.
 * **2026.08:** CLARE, our sparsity-based framework for scalable class-incremental continual learning, is accepted to BMVC 2026.
