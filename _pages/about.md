@@ -57,9 +57,9 @@ For the full and most up-to-date publication list, please see my [Google Scholar
 
 ## News
 
-* **2026.11:** CLARE, our sparsity-based framework for scalable class-incremental continual learning, is accepted to BMVC 2026.
 * **2026.10:** A2Mamba is accepted to TPAMI 2026.
 * **2026.10:** Our study on the accuracy-safety trade-off of large reasoning models in clinical diagnostics is published in Nature Communications.
+* **2026.08:** CLARE, our sparsity-based framework for scalable class-incremental continual learning, is accepted to BMVC 2026.
 * **2026.02:** CaRE, our work on scaling continual learning to 300+ tasks with bi-level routing mixture-of-experts, is available on arXiv.
 * **2025.07:** LaMamba-Diff is accepted to BMVC 2025.
 * **2025.05:** DreamDA is submitted as a journal manuscript.
