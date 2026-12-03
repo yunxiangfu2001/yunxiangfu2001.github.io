@@ -88,8 +88,8 @@ publication_category:
     title: 'Continual Learning for Vision Foundation Models'
   diffusion-models:
     title: 'Diffusion Models and Data Augmentation'
-  cross-domain-representation-learning:
-    title: 'Cross-Domain Foundation Model Representation Learning'
+  biomedical-ai:
+    title: 'Biomedical AI'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
